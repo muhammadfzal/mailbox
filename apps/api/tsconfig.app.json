@@ -1,0 +1,22 @@
+{
+    "extends": "./tsconfig.json",
+    "compilerOptions": {
+        "outDir": "../../dist/out-tsc",
+        "module": "commonjs",
+        "resolveJsonModule": true,
+        "types": ["node"],
+        "emitDecoratorMetadata": true,
+        "target": "es2021",
+        "sourceMap": true,
+        "baseUrl": ".",
+        "paths": {
+            "@g42-workspace/shared": ["../../libs/shared/src/index.ts"],
+            "@g42-workspace/shared-api": ["../../libs/shared-api/src/index.ts"],
+            "@g42-workspace/shared-graphql": ["../../libs/shared-graphql/src/index.ts"],
+            "@guards": ["src/authentication/guards/index.ts"],
+            "@permission": ["src/authentication/permission/index.ts"]
+        }
+    },
+    "exclude": ["**/*.spec.ts", "**/*.test.ts"],
+    "include": ["**/*.ts"]
+}

@@ -1,0 +1,9 @@
+{
+    "name": "@g42-workspace/shared-graphql",
+    "$schema": "../../node_modules/nx/schemas/project-schema.json",
+    "sourceRoot": "libs/shared-graphql/src",
+    "projectType": "library",
+    "tags": [],
+    "targets": {},
+    "main": "./src/generated.ts"
+}

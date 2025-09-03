@@ -1,0 +1,16 @@
+version: '3.7'
+
+services:
+    db:
+        image: postgres:14.1-alpine
+        restart: always
+        environment:
+            - POSTGRES_USER=postgres
+            - POSTGRES_PASSWORD=G42MusaviR!!!2025Dev
+        ports:
+            - 5432:5432
+        volumes:
+            - db:/var/lib/postgresql/data
+            - ./init.sql:/docker-entrypoint-initdb.d/init.sql
+volumes:
+    db:

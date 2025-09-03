@@ -1,0 +1,64 @@
+{
+    "name": "webapp",
+    "$schema": "../../node_modules/nx/schemas/project-schema.json",
+    "sourceRoot": "apps/webapp/src",
+    "projectType": "application",
+    "tags": [],
+    "targets": {
+        "graphql-codegen": {
+            "executor": "@nx/js:run-commands",
+            "options": {
+                "command": "graphql-codegen --config scripts/graphql/codegen.ts",
+                "cwd": ".",
+                "generatePackageJson": true
+            }
+        },
+        "build": {
+            "executor": "@nx/next:build",
+            "outputs": ["{options.outputPath}"],
+            "options": {
+                "outputPath": "dist/apps/webapp",
+                "postcssConfig": "apps/webapp/postcss.config.js"
+            },
+            "configurations": {
+                "production": {
+                    "outputPath": "dist/apps/webapp"
+                }
+            }
+        },
+        "serve": {
+            "executor": "@nx/next:server",
+            "options": {
+                "buildTarget": "webapp:build",
+                "dev": true
+            },
+            "configurations": {
+                "production": {
+                    "buildTarget": "webapp:build:production",
+                    "dev": false
+                }
+            }
+        },
+        "export": {
+            "executor": "@nx/next:export",
+            "options": {
+                "buildTarget": "webapp:build:production",
+                "out": "dist/apps/webapp/exported"
+            }
+        },
+        "lint": {
+            "executor": "@nx/eslint:lint",
+            "options": {
+                "lintFilePatterns": ["apps/webapp/**/*.{ts,tsx,js,jsx}"]
+            }
+        },
+        "test": {
+            "executor": "@nx/jest:jest",
+            "outputs": ["coverage/apps/webapp"],
+            "options": {
+                "jestConfig": "apps/webapp/jest.config.ts",
+                "passWithNoTests": true
+            }
+        }
+    }
+}

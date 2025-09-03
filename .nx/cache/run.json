@@ -1,0 +1,21 @@
+{
+    "run": {
+        "command": "nx serve api",
+        "startTime": "2025-09-02T05:29:46.538Z",
+        "endTime": "2025-09-02T06:33:39.743Z",
+        "inner": false
+    },
+    "tasks": [
+        {
+            "taskId": "api:serve:development",
+            "target": "serve",
+            "projectName": "api",
+            "hash": "9520401698696138692",
+            "startTime": "2025-09-02T05:29:46.592Z",
+            "endTime": "2025-09-02T06:33:39.718Z",
+            "params": "",
+            "cacheStatus": "cache-miss",
+            "status": 1
+        }
+    ]
+}

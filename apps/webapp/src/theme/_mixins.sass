@@ -1,0 +1,28 @@
+@import './functions'
+@import './variables'
+
+@mixin box()
+  border-radius: spacing(2)
+  border: 1px solid $box-stroke
+  background: $box-background
+  box-shadow: 0px 0px 15px 0px rgba(0, 0, 0, 0.51) inset
+
+@mixin scrollBar()
+  &::-webkit-scrollbar
+    width: 6px
+    height: 6px
+
+  &::-webkit-scrollbar-track
+    background: transparent
+
+  &::-webkit-scrollbar-thumb
+    background: #575758
+    border-radius: 4px
+    &:hover
+      background: #6d6d6e
+
+@mixin noScrollBar()
+  &::-webkit-scrollbar
+    display: none
+  scrollbar-width: none
+  -ms-overflow-style: none

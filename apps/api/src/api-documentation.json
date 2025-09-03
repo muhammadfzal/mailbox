@@ -1,0 +1,14 @@
+{
+    "SIGNUP": "This API takes in parameters to create user. On successful creation, userId of the newly created user is returned. Else error is thrown",
+    "SIGNIN": "This API will throw an error incase of wrong credentials. Successful response will include the userid, accessToken and refresh token",
+    "UPDATEUSER": "Updates the user profile by passing the userId and details. If nic, age, gender are already added during signUp, they will not be updated. Contact administration to update those details if you want to.",
+    "RESETPASSWORD": "This API allows the user to reset their password",
+    "GETUSERS": "Lists all the users according to the given filters",
+    "GETUSERBY": "Returns the user details with respect to either id, username or email. id takes the precedence followed by email and then username. If all parameters are given empty, the API will return an error",
+    "GETUSER": "Returns the user details with respect to id",
+    "GETMYDETAILS": "This API would return the data of the current user who is signed in",
+    "REFRESHTOKEN": "Returns a new access token when a valid refresh token is provided",
+    "ARCHIVEUSER": "Archives a specific user",
+    "GETARCHIVEDUSERS": "Returns a list of archived users",
+    "VERIFYUNIQUEEMAIL": "This API verifies whether the provided email is unqiue or not"
+}

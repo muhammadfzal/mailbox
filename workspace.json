@@ -1,0 +1,10 @@
+{
+    "version": 1,
+    "projects": {
+        "api": "apps/api",
+        "webapp": "apps/webapp",
+        "scheduler-service": "apps/scheduler-service",
+        "shared": "libs/shared",
+        "shared-api": "libs/shared-api"
+    }
+}

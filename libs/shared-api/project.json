@@ -1,0 +1,14 @@
+{
+    "root": "libs/shared-api",
+    "sourceRoot": "libs/shared-api/src",
+    "targets": {
+        "lint": {
+            "executor": "@nx/linter:eslint",
+            "outputs": ["{options.outputFile}"],
+            "options": {
+                "lintFilePatterns": ["libs/shared-api/**/*.ts"]
+            }
+        }
+    },
+    "tags": []
+}
