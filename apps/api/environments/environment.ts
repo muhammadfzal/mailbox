@@ -7,13 +7,13 @@ export const dbConfig = {
     host: 'localhost',
     port: 5432,
     username: 'postgres',
-    password: 'postgres', 
+    password: 'postgres',
     database: 'mailbox',
     ssl: {
         rejectUnauthorized: false,
         requestCert: false,
         ca: undefined
     },
-    synchronize: true, 
+    synchronize: true,
     autoLoadEntities: true
 }

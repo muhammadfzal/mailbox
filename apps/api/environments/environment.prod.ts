@@ -20,10 +20,7 @@ export const rootUserDetails = {
         width: 1024,
         steps: 25
     },
-    awsDetails = {
-
-
-    },
+    awsDetails = {},
     dbConfig = {
         type: 'postgres',
         host: 'localhost',

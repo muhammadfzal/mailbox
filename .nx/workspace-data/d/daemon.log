@@ -4616,3 +4616,443 @@ Creating project graph nodes with @nx/webpack/plugin
 [NX v21.0.0 Daemon Server] - 2025-09-02T13:15:35.222Z - [WATCHER]: Stopping the watcher for c:\Users\KalPay Financials\Desktop\mailbox (sources)
 [NX v21.0.0 Daemon Server] - 2025-09-02T13:15:35.223Z - [WATCHER]: Stopping the watcher for c:\Users\KalPay Financials\Desktop\mailbox (outputs)
 [NX v21.0.0 Daemon Server] - 2025-09-02T13:15:35.263Z - Server stopped because: "10800000ms of inactivity"
+Debugger listening on ws://127.0.0.1:49485/b7b136b3-e8bd-4469-8ef3-e6358c43f095
+For help, see: https://nodejs.org/en/docs/inspector
+Debugger attached.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:23:51.616Z - Started listening on: \\.\pipe\nx\C:\Users\KALPAY~1\AppData\Local\Temp\c4665bd624eed7ef9e8f\d.sock
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:23:51.631Z - [WATCHER]: Subscribed to changes within: C:\Users\KalPay Financials\Desktop\mailbox (native)
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:23:51.638Z - Established a connection. Number of open connections: 1
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:23:51.640Z - Established a connection. Number of open connections: 2
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:23:51.644Z - Closed a connection. Number of open connections: 1
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:23:51.661Z - [REQUEST]: Client Request for Project Graph Received
+Debugger listening on ws://127.0.0.1:49489/3755ccec-2b6f-44e1-9959-d6222b3ecaa9
+For help, see: https://nodejs.org/en/docs/inspector
+Debugger listening on ws://127.0.0.1:49490/85340d25-0c71-4485-b166-273264d42e19
+For help, see: https://nodejs.org/en/docs/inspector
+Debugger listening on ws://127.0.0.1:49491/246fe7ec-f926-48f3-829f-fe7b5278bda4
+For help, see: https://nodejs.org/en/docs/inspector
+Debugger listening on ws://127.0.0.1:49492/dbd5c1fd-3e37-45b7-a853-e49809ad5624
+For help, see: https://nodejs.org/en/docs/inspector
+Debugger listening on ws://127.0.0.1:49493/e23ce3ee-25a2-4b21-b1ff-2e0243ac3484
+For help, see: https://nodejs.org/en/docs/inspector
+Debugger listening on ws://127.0.0.1:49494/f9789637-2bff-4545-a5f2-8c77ab480919
+For help, see: https://nodejs.org/en/docs/inspector
+Debugger listening on ws://127.0.0.1:49495/351e21d3-c7df-4740-8b9f-372af8cc5490
+For help, see: https://nodejs.org/en/docs/inspector
+Debugger listening on ws://127.0.0.1:49496/9911af38-c410-4c1c-9650-de321a89d9f9
+For help, see: https://nodejs.org/en/docs/inspector
+Debugger attached.
+Debugger attached.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:23:55.060Z - Time taken for 'Load Nx Plugin: @nx/webpack/plugin' 3394.177ms
+Debugger attached.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:23:56.030Z - Time taken for 'Load Nx Plugin: @nx/eslint/plugin' 4350.688099999999ms
+Debugger attached.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:23:57.638Z - Time taken for 'Load Nx Plugin: @nx/react/router-plugin' 5952.063499999999ms
+Debugger attached.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:23:58.869Z - Time taken for 'Load Nx Plugin: @nx/next/plugin' 7184.740500000001ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:23:59.196Z - Time taken for 'Load Nx Plugin: C:\Users\KalPay Financials\Desktop\mailbox\node_modules\nx\src\plugins\package-json' 7504.312600000001ms
+Debugger attached.
+Debugger attached.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:00.252Z - Time taken for 'Load Nx Plugin: C:\Users\KalPay Financials\Desktop\mailbox\node_modules\nx\src\plugins\js' 8561.1829ms
+Debugger attached.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:01.512Z - Time taken for 'loadSpecifiedNxPlugins' 9841.8ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:01.648Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:01.648Z - [REQUEST]: 
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:01.648Z - [REQUEST]: 
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:01.666Z - Time taken for 'loadDefaultNxPlugins' 9956.3313ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:01.670Z - Established a connection. Number of open connections: 2
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:01.672Z - Established a connection. Number of open connections: 3
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:01.673Z - Closed a connection. Number of open connections: 2
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:01.673Z - Closed a connection. Number of open connections: 1
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:01.674Z - Established a connection. Number of open connections: 2
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:01.675Z - Established a connection. Number of open connections: 3
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:01.675Z - Established a connection. Number of open connections: 4
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:01.676Z - Established a connection. Number of open connections: 5
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:01.677Z - Closed a connection. Number of open connections: 4
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:01.677Z - Closed a connection. Number of open connections: 3
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:01.682Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:01.682Z - Established a connection. Number of open connections: 4
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:01.683Z - Established a connection. Number of open connections: 5
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:01.683Z - Established a connection. Number of open connections: 6
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:01.687Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:01.688Z - Established a connection. Number of open connections: 7
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:01.688Z - Closed a connection. Number of open connections: 6
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:01.689Z - Done responding to the client handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:01.689Z - Handled HASH_GLOB. Handling time: 2. Response time: 7.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:01.693Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:01.699Z - [REQUEST]: Responding to the client. handleGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:01.700Z - Done responding to the client handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:01.700Z - Handled HASH_GLOB. Handling time: 1. Response time: 13.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:01.705Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:01.707Z - Done responding to the client handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:01.707Z - Handled HASH_GLOB. Handling time: 1. Response time: 14.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:01.708Z - Done responding to the client handleGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:01.708Z - Handled GLOB. Handling time: 3. Response time: 9.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:01.709Z - Done responding to the client handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:01.709Z - Handled HASH_GLOB. Handling time: 0. Response time: 4.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:01.770Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:01.781Z - Done responding to the client handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:01.782Z - Handled HASH_GLOB. Handling time: 55. Response time: 12.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:16.830Z - Time taken for 'build-project-configs' 14968.669999999998ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:16.887Z - Time taken for '@nx/vite/plugin:createDependencies' 116.70890000000145ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:24.125Z - [SYNC]: collect registered sync generators
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:24.129Z - [REQUEST]: Responding to the client. project-graph
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:24.136Z - Time taken for 'total for creating and serializing project graph' 32468.261300000002ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:24.139Z - Done responding to the client project-graph
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:24.141Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 32469. Response time: 12.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:24.320Z - [REQUEST]: Responding to the client. handleRunPreTasksExecution
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:24.321Z - Time taken for 'preTasksExecution' 4.048000000002503ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:24.323Z - Done responding to the client handleRunPreTasksExecution
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:24.324Z - Handled PRE_TASKS_EXECUTION. Handling time: 5. Response time: 4.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:24.887Z - [REQUEST]: Responding to the client. handleHashTasks
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:24.889Z - Done responding to the client handleHashTasks
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:24.889Z - Handled HASH_TASKS. Handling time: 218. Response time: 2.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:25.000Z - [REQUEST]: Responding to the client. handleGetEstimatedTaskTimings
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:25.002Z - Done responding to the client handleGetEstimatedTaskTimings
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:25.003Z - Handled GET_ESTIMATED_TASK_TIMINGS. Handling time: 15. Response time: 3.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:29.678Z - [WATCHER]: Processing file changes in outputs
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:24:59.556Z - [WATCHER]: Processing file changes in outputs
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:20.941Z - [WATCHER]: Processing file changes in outputs
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:20.946Z - [WATCHER]: apps/api/environments/environment.ts was modified
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:21.056Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:21.058Z - [REQUEST]: apps/api/environments/environment.ts
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:21.058Z - [REQUEST]: 
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:21.105Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:21.120Z - [REQUEST]: Responding to the client. handleGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:21.128Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:21.134Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:21.138Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:21.139Z - Time taken for 'hash changed files from watcher' 1.8729999999923166ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:21.140Z - Done responding to the client handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:21.141Z - Handled HASH_GLOB. Handling time: 2. Response time: 36.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:21.141Z - Done responding to the client handleGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:21.142Z - Handled GLOB. Handling time: 6. Response time: 22.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:21.154Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:21.167Z - Done responding to the client handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:21.167Z - Handled HASH_GLOB. Handling time: 4. Response time: 39.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:21.168Z - Done responding to the client handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:21.168Z - Handled HASH_GLOB. Handling time: 1. Response time: 34.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:21.169Z - Done responding to the client handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:21.169Z - Handled HASH_GLOB. Handling time: 0. Response time: 32.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:21.170Z - Done responding to the client handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:21.171Z - Handled HASH_GLOB. Handling time: 10. Response time: 17.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:21.478Z - Time taken for 'build-project-configs' 348.7381000000023ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:21.481Z - Time taken for '@nx/vite/plugin:createDependencies' 29.366300000008778ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:21.691Z - [SYNC]: collect registered sync generators
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:21.695Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:21.696Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:21.697Z - Time taken for 'total execution time for createProjectGraph()' 157.24680000000808ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:24.425Z - [WATCHER]: Processing file changes in outputs
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:41.285Z - [WATCHER]: apps/api/environments/environment.ts was modified
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:41.287Z - [WATCHER]: Processing file changes in outputs
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:41.489Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:41.489Z - [REQUEST]: apps/api/environments/environment.ts
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:41.489Z - [REQUEST]: 
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:41.536Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:41.541Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:41.553Z - [REQUEST]: Responding to the client. handleGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:41.556Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:41.559Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:41.560Z - Time taken for 'hash changed files from watcher' 1.5442999999941094ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:41.561Z - Done responding to the client handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:41.561Z - Handled HASH_GLOB. Handling time: 4. Response time: 25.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:41.562Z - Done responding to the client handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:41.563Z - Handled HASH_GLOB. Handling time: 2. Response time: 22.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:41.563Z - Done responding to the client handleGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:41.563Z - Handled GLOB. Handling time: 2. Response time: 11.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:41.578Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:41.579Z - Done responding to the client handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:41.579Z - Handled HASH_GLOB. Handling time: 1. Response time: 23.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:41.580Z - Done responding to the client handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:41.580Z - Handled HASH_GLOB. Handling time: 1. Response time: 21.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:41.591Z - Done responding to the client handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:41.591Z - Handled HASH_GLOB. Handling time: 13. Response time: 13.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:41.770Z - Time taken for 'build-project-configs' 222.9316000000108ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:41.774Z - Time taken for '@nx/vite/plugin:createDependencies' 24.204799999992247ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:41.905Z - [SYNC]: collect registered sync generators
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:41.906Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:41.907Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:41.907Z - Time taken for 'total execution time for createProjectGraph()' 114.82169999998587ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:43.514Z - [WATCHER]: Processing file changes in outputs
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:52.428Z - [WATCHER]: Processing file changes in outputs
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:52.437Z - [WATCHER]: apps/api/environments/environment.ts was modified
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:52.849Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:52.849Z - [REQUEST]: apps/api/environments/environment.ts
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:52.849Z - [REQUEST]: 
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:52.863Z - [REQUEST]: Responding to the client. handleGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:52.867Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:52.867Z - Time taken for 'hash changed files from watcher' 0.9334999999991851ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:52.870Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:52.873Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:52.876Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:52.877Z - Done responding to the client handleGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:52.877Z - Handled GLOB. Handling time: 2. Response time: 14.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:52.884Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:52.884Z - Done responding to the client handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:52.884Z - Handled HASH_GLOB. Handling time: 1. Response time: 17.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:52.885Z - Done responding to the client handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:52.886Z - Handled HASH_GLOB. Handling time: 0. Response time: 16.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:52.886Z - Done responding to the client handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:52.886Z - Handled HASH_GLOB. Handling time: 1. Response time: 13.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:52.887Z - Done responding to the client handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:52.887Z - Handled HASH_GLOB. Handling time: 0. Response time: 11.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:52.887Z - Done responding to the client handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:52.888Z - Handled HASH_GLOB. Handling time: 4. Response time: 4.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:52.996Z - Time taken for 'build-project-configs' 120.97019999999611ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:52.998Z - Time taken for '@nx/vite/plugin:createDependencies' 17.077799999999115ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:53.113Z - [SYNC]: collect registered sync generators
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:53.114Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:53.115Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:53.115Z - Time taken for 'total execution time for createProjectGraph()' 103.18069999999716ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:25:54.841Z - [WATCHER]: Processing file changes in outputs
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:26:19.595Z - [WATCHER]: apps/api/environments/environment.ts was modified
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:26:19.595Z - [WATCHER]: Processing file changes in outputs
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:26:20.406Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:26:20.406Z - [REQUEST]: apps/api/environments/environment.ts
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:26:20.406Z - [REQUEST]: 
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:26:20.423Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:26:20.427Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:26:20.431Z - [REQUEST]: Responding to the client. handleGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:26:20.434Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:26:20.437Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:26:20.437Z - Time taken for 'hash changed files from watcher' 1.329700000002049ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:26:20.439Z - Done responding to the client handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:26:20.439Z - Handled HASH_GLOB. Handling time: 1. Response time: 16.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:26:20.439Z - Done responding to the client handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:26:20.439Z - Handled HASH_GLOB. Handling time: 1. Response time: 12.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:26:20.441Z - Done responding to the client handleGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:26:20.441Z - Handled GLOB. Handling time: 2. Response time: 10.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:26:20.447Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:26:20.447Z - Done responding to the client handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:26:20.447Z - Handled HASH_GLOB. Handling time: 0. Response time: 13.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:26:20.447Z - Done responding to the client handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:26:20.448Z - Handled HASH_GLOB. Handling time: 1. Response time: 11.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:26:20.456Z - Done responding to the client handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:26:20.457Z - Handled HASH_GLOB. Handling time: 3. Response time: 10.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:26:20.572Z - Time taken for 'build-project-configs' 129.35569999998552ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:26:20.574Z - Time taken for '@nx/vite/plugin:createDependencies' 23.05299999998533ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:26:20.664Z - [SYNC]: collect registered sync generators
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:26:20.665Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:26:20.666Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:26:20.666Z - Time taken for 'total execution time for createProjectGraph()' 90.76069999998435ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:26:21.402Z - [WATCHER]: Processing file changes in outputs
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:27:12.794Z - [WATCHER]: Processing file changes in outputs
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:27:12.809Z - [WATCHER]: apps/api/environments/environment.ts was modified
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:27:14.416Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:27:14.416Z - [REQUEST]: apps/api/environments/environment.ts
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:27:14.416Z - [REQUEST]: 
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:27:14.432Z - [REQUEST]: Responding to the client. handleGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:27:14.436Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:27:14.437Z - Time taken for 'hash changed files from watcher' 0.7520000000076834ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:27:14.440Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:27:14.445Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:27:14.448Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:27:14.448Z - Done responding to the client handleGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:27:14.449Z - Handled GLOB. Handling time: 2. Response time: 17.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:27:14.455Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:27:14.455Z - Done responding to the client handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:27:14.456Z - Handled HASH_GLOB. Handling time: 1. Response time: 20.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:27:14.456Z - Done responding to the client handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:27:14.457Z - Handled HASH_GLOB. Handling time: 1. Response time: 17.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:27:14.457Z - Done responding to the client handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:27:14.457Z - Handled HASH_GLOB. Handling time: 1. Response time: 12.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:27:14.457Z - Done responding to the client handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:27:14.457Z - Handled HASH_GLOB. Handling time: 1. Response time: 9.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:27:14.458Z - Done responding to the client handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:27:14.458Z - Handled HASH_GLOB. Handling time: 4. Response time: 3.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:27:14.601Z - Time taken for 'build-project-configs' 166.24520000000484ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:27:14.602Z - Time taken for '@nx/vite/plugin:createDependencies' 9.960499999986496ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:27:14.695Z - [SYNC]: collect registered sync generators
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:27:14.696Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:27:14.697Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:27:14.697Z - Time taken for 'total execution time for createProjectGraph()' 77.9433999999892ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:27:15.089Z - [WATCHER]: Processing file changes in outputs
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:29:04.690Z - [WATCHER]: apps/api/src/authentication/guards/authentication.guard.ts was modified
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:29:04.694Z - [WATCHER]: Processing file changes in outputs
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:29:06.862Z - [WATCHER]: Processing file changes in outputs
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:29:07.908Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:29:07.908Z - [REQUEST]: apps/api/src/authentication/guards/authentication.guard.ts
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:29:07.908Z - [REQUEST]: 
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:29:07.925Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:29:07.928Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:29:07.932Z - [REQUEST]: Responding to the client. handleGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:29:07.933Z - Time taken for 'hash changed files from watcher' 0.779500000004191ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:29:07.936Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:29:07.938Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:29:07.939Z - Done responding to the client handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:29:07.940Z - Handled HASH_GLOB. Handling time: 1. Response time: 15.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:29:07.940Z - Done responding to the client handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:29:07.940Z - Handled HASH_GLOB. Handling time: 0. Response time: 12.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:29:07.941Z - Done responding to the client handleGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:29:07.941Z - Handled GLOB. Handling time: 1. Response time: 9.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:29:07.949Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:29:07.949Z - Done responding to the client handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:29:07.949Z - Handled HASH_GLOB. Handling time: 1. Response time: 13.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:29:07.950Z - Done responding to the client handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:29:07.950Z - Handled HASH_GLOB. Handling time: 0. Response time: 12.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:29:07.958Z - Done responding to the client handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:29:07.958Z - Handled HASH_GLOB. Handling time: 3. Response time: 9.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:29:08.069Z - Time taken for 'build-project-configs' 128.5689999999595ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:29:08.071Z - Time taken for '@nx/vite/plugin:createDependencies' 20.861900000018068ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:29:08.164Z - [SYNC]: collect registered sync generators
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:29:08.165Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:29:08.165Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:29:08.166Z - Time taken for 'total execution time for createProjectGraph()' 93.3803000000189ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:31:05.178Z - [WATCHER]: apps/api/src/user-module/user/user.service.ts was modified
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:31:05.182Z - [WATCHER]: Processing file changes in outputs
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:31:07.945Z - [WATCHER]: Processing file changes in outputs
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:31:11.589Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:31:11.591Z - [REQUEST]: apps/api/src/user-module/user/user.service.ts
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:31:11.592Z - [REQUEST]: 
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:31:11.659Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:31:11.665Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:31:11.676Z - [REQUEST]: Responding to the client. handleGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:31:11.680Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:31:11.685Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:31:11.685Z - Time taken for 'hash changed files from watcher' 5.262700000021141ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:31:11.688Z - Done responding to the client handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:31:11.688Z - Handled HASH_GLOB. Handling time: 2. Response time: 29.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:31:11.689Z - Done responding to the client handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:31:11.689Z - Handled HASH_GLOB. Handling time: 2. Response time: 24.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:31:11.690Z - Done responding to the client handleGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:31:11.690Z - Handled GLOB. Handling time: 8. Response time: 14.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:31:11.698Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:31:11.699Z - Done responding to the client handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:31:11.699Z - Handled HASH_GLOB. Handling time: 0. Response time: 19.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:31:11.700Z - Done responding to the client handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:31:11.700Z - Handled HASH_GLOB. Handling time: 1. Response time: 15.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:31:11.710Z - Done responding to the client handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:31:11.710Z - Handled HASH_GLOB. Handling time: 4. Response time: 12.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:31:11.833Z - Time taken for 'build-project-configs' 187.28680000000168ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:31:11.835Z - Time taken for '@nx/vite/plugin:createDependencies' 20.286699999996927ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:31:11.939Z - [SYNC]: collect registered sync generators
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:31:11.940Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:31:11.941Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:31:11.941Z - Time taken for 'total execution time for createProjectGraph()' 98.66129999997793ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:31:56.098Z - [WATCHER]: apps/api/src/authentication/guards/root-authentication.guard.ts was modified
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:31:56.100Z - [WATCHER]: Processing file changes in outputs
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:31:58.161Z - [WATCHER]: Processing file changes in outputs
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:02.509Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:02.509Z - [REQUEST]: apps/api/src/authentication/guards/root-authentication.guard.ts
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:02.510Z - [REQUEST]: 
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:02.532Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:02.537Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:02.542Z - [REQUEST]: Responding to the client. handleGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:02.545Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:02.549Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:02.549Z - Time taken for 'hash changed files from watcher' 1.1344000000390224ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:02.551Z - Done responding to the client handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:02.551Z - Handled HASH_GLOB. Handling time: 0. Response time: 19.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:02.551Z - Done responding to the client handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:02.551Z - Handled HASH_GLOB. Handling time: 2. Response time: 14.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:02.552Z - Done responding to the client handleGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:02.553Z - Handled GLOB. Handling time: 3. Response time: 11.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:02.560Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:02.561Z - Done responding to the client handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:02.561Z - Handled HASH_GLOB. Handling time: 0. Response time: 16.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:02.562Z - Done responding to the client handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:02.562Z - Handled HASH_GLOB. Handling time: 1. Response time: 13.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:02.572Z - Done responding to the client handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:02.573Z - Handled HASH_GLOB. Handling time: 5. Response time: 13.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:02.665Z - Time taken for 'build-project-configs' 132.5783999999985ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:02.667Z - Time taken for '@nx/vite/plugin:createDependencies' 10.167500000039581ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:02.751Z - [SYNC]: collect registered sync generators
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:02.752Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:02.752Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:02.752Z - Time taken for 'total execution time for createProjectGraph()' 70.4423999999999ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:06.784Z - [WATCHER]: Processing file changes in outputs
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:06.790Z - [WATCHER]: apps/api/src/authentication/guards/root-authentication.guard.ts was modified
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:08.906Z - [WATCHER]: Processing file changes in outputs
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:13.200Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:13.200Z - [REQUEST]: apps/api/src/authentication/guards/root-authentication.guard.ts
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:13.200Z - [REQUEST]: 
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:13.221Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:13.226Z - [REQUEST]: Responding to the client. handleGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:13.230Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:13.231Z - Time taken for 'hash changed files from watcher' 1.0485000000335276ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:13.236Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:13.240Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:13.241Z - Done responding to the client handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:13.241Z - Handled HASH_GLOB. Handling time: 2. Response time: 20.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:13.241Z - Done responding to the client handleGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:13.241Z - Handled GLOB. Handling time: 2. Response time: 15.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:13.249Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:13.249Z - Done responding to the client handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:13.250Z - Handled HASH_GLOB. Handling time: 1. Response time: 20.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:13.251Z - Done responding to the client handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:13.251Z - Handled HASH_GLOB. Handling time: 1. Response time: 15.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:13.252Z - Done responding to the client handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:13.252Z - Handled HASH_GLOB. Handling time: 0. Response time: 12.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:13.253Z - Done responding to the client handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:13.253Z - Handled HASH_GLOB. Handling time: 5. Response time: 4.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:13.418Z - Time taken for 'build-project-configs' 182.56630000000587ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:13.422Z - Time taken for '@nx/vite/plugin:createDependencies' 22.81319999997504ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:13.529Z - [SYNC]: collect registered sync generators
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:13.530Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:13.530Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:32:13.531Z - Time taken for 'total execution time for createProjectGraph()' 104.3240999999689ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:34:58.974Z - [WATCHER]: Processing file changes in outputs
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:34:58.977Z - [WATCHER]: .git was deleted
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:35:05.394Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:35:05.395Z - [REQUEST]: 
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:35:05.395Z - [REQUEST]: .git
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:35:05.459Z - [REQUEST]: Responding to the client. handleGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:35:05.471Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:35:05.487Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:35:05.498Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:35:05.506Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:35:05.508Z - Time taken for 'hash changed files from watcher' 3.8200999998953193ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:35:05.510Z - Done responding to the client handleGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:35:05.511Z - Handled GLOB. Handling time: 5. Response time: 52.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:35:05.520Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:35:05.520Z - Done responding to the client handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:35:05.521Z - Handled HASH_GLOB. Handling time: 3. Response time: 50.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:35:05.521Z - Done responding to the client handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:35:05.521Z - Handled HASH_GLOB. Handling time: 7. Response time: 34.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:35:05.522Z - Done responding to the client handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:35:05.522Z - Handled HASH_GLOB. Handling time: 3. Response time: 24.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:35:05.523Z - Done responding to the client handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:35:05.523Z - Handled HASH_GLOB. Handling time: 1. Response time: 17.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:35:05.534Z - Done responding to the client handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:35:05.534Z - Handled HASH_GLOB. Handling time: 5. Response time: 14.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:35:05.569Z - Time taken for 'build-project-configs' 130.04409999994095ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:35:05.574Z - Time taken for '@nx/vite/plugin:createDependencies' 19.334999999962747ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:35:05.656Z - [SYNC]: collect registered sync generators
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:35:05.657Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:35:05.658Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:35:05.658Z - Time taken for 'total execution time for createProjectGraph()' 73.75979999999981ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:36:37.107Z - [WATCHER]: Processing file changes in outputs
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:36:38.965Z - [WATCHER]: Processing file changes in outputs
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:36:38.968Z - [WATCHER]: 0 file(s) created or restored, 2 file(s) modified, 0 file(s) deleted
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:36:39.844Z - [WATCHER]: apps/api/src/user-module/user/user.service.ts was modified
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:36:39.845Z - [WATCHER]: Processing file changes in outputs
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:36:41.684Z - [WATCHER]: Processing file changes in outputs
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:36:45.287Z - [WATCHER]: Processing file changes in outputs
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:36:45.383Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:36:45.383Z - [REQUEST]: apps/api/environments/environment.prod.ts,apps/api/environments/environment.ts,apps/api/src/user-module/user/user.service.ts
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:36:45.384Z - [REQUEST]: 
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:36:45.406Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:36:45.428Z - [REQUEST]: Responding to the client. handleGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:36:45.438Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:36:45.438Z - Time taken for 'hash changed files from watcher' 3.8881999999284744ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:36:45.447Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:36:45.457Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:36:45.458Z - Done responding to the client handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:36:45.458Z - Handled HASH_GLOB. Handling time: 2. Response time: 52.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:36:45.459Z - Done responding to the client handleGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:36:45.459Z - Handled GLOB. Handling time: 17. Response time: 31.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:36:45.468Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:36:45.469Z - Done responding to the client handleHashGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:36:45.469Z - Handled HASH_GLOB. Handling time: 7. Response time: 31.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:36:45.470Z - Done responding to the client handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:36:45.471Z - Handled HASH_GLOB. Handling time: 1. Response time: 24.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:36:45.480Z - Done responding to the client handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:36:45.481Z - Handled HASH_GLOB. Handling time: 0. Response time: 24.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:36:45.481Z - Done responding to the client handleHashMultiGlob
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:36:45.481Z - Handled HASH_GLOB. Handling time: 5. Response time: 13.
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:36:45.643Z - Time taken for 'build-project-configs' 219.04489999997895ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:36:45.645Z - Time taken for '@nx/vite/plugin:createDependencies' 22.217899999930523ms
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:36:45.791Z - [SYNC]: collect registered sync generators
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:36:45.792Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:36:45.793Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.0.0 Daemon Server] - 2025-09-03T13:36:45.793Z - Time taken for 'total execution time for createProjectGraph()' 129.0056999999797ms

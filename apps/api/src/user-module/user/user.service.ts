@@ -46,7 +46,6 @@ export class UserService extends BaseClass<ProfileEntity> implements OnApplicati
             //     name: rootUserDetails.user_type,
             //   },
             // ]);
-
             //   userEntity.role = [role];
         }
     }

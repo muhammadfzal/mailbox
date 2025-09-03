@@ -72,16 +72,28 @@
   "fileMap": {
     "nonProjectFiles": [
       {
+        "file": ".gitignore",
+        "hash": "10225564090235950280"
+      },
+      {
         "file": "eslint.config.mjs",
         "hash": "12844051293506461974"
       },
       {
-        "file": "README.md",
-        "hash": "5370221138917518518"
+        "file": "infrastructure/redis/staging/redis.conf",
+        "hash": "16173569810040730044"
       },
       {
-        "file": ".gitignore",
-        "hash": "10225564090235950280"
+        "file": "scripts/get-env.sh",
+        "hash": "12803673470634833059"
+      },
+      {
+        "file": "package.json",
+        "hash": "16367217776800274837"
+      },
+      {
+        "file": "components.json",
+        "hash": "2123469426705294420"
       },
       {
         "file": "docker-compose.yml",
@@ -92,56 +104,44 @@
         "hash": "3244421341483603138"
       },
       {
-        "file": "infrastructure/redis/staging/redis.conf",
-        "hash": "16173569810040730044"
-      },
-      {
-        "file": "package-lock.json",
-        "hash": "14636619177098852608"
-      },
-      {
         "file": "migrations/1.0.1.sql",
         "hash": "11574146991225478542"
-      },
-      {
-        "file": "scripts/graphql/codegen.ts",
-        "hash": "1230280598778004646"
-      },
-      {
-        "file": ".prettierrc",
-        "hash": "1796394425042730207"
-      },
-      {
-        "file": "migrations/1.0.0.sql",
-        "hash": "4287919596527508378"
-      },
-      {
-        "file": "package.json",
-        "hash": "16367217776800274837"
       },
       {
         "file": "workspace.json",
         "hash": "595715320024180376"
       },
       {
-        "file": "components.json",
-        "hash": "2123469426705294420"
-      },
-      {
         "file": "nx.json",
         "hash": "5357415818003967923"
+      },
+      {
+        "file": "README.md",
+        "hash": "5370221138917518518"
       },
       {
         "file": "infrastructure/redis/staging/docker-compose.yml",
         "hash": "4648970707971422871"
       },
       {
+        "file": ".prettierrc",
+        "hash": "1796394425042730207"
+      },
+      {
         "file": "tsconfig.base.json",
         "hash": "15187902148820640674"
       },
       {
-        "file": "scripts/get-env.sh",
-        "hash": "12803673470634833059"
+        "file": "package-lock.json",
+        "hash": "14636619177098852608"
+      },
+      {
+        "file": "migrations/1.0.0.sql",
+        "hash": "4287919596527508378"
+      },
+      {
+        "file": "scripts/graphql/codegen.ts",
+        "hash": "1230280598778004646"
       }
     ],
     "projectFileMap": {
@@ -156,14 +156,14 @@
         },
         {
           "file": "apps/api/environments/environment.prod.ts",
-          "hash": "156452976387665573",
+          "hash": "4284628623248882142",
           "deps": [
             "shared"
           ]
         },
         {
           "file": "apps/api/environments/environment.ts",
-          "hash": "16459128808468833561"
+          "hash": "3895743735208174582"
         },
         {
           "file": "apps/api/jest.config.js",
@@ -503,7 +503,7 @@
         },
         {
           "file": "apps/api/src/user-module/user/user.service.ts",
-          "hash": "1143175007952477066",
+          "hash": "5601689917506887671",
           "deps": [
             "npm:typeorm",
             "npm:@nestjs/common",
